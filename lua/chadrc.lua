@@ -5,16 +5,16 @@ local M = {}
 local highlights = require "highlights"
 
 M.ui = {
-  theme = "catppuccin",
-  theme_toggle = { "catppuccin", "one_light" },
+  theme = "onedark",
+  theme_toggle = { "catppuccin", "onedark" },
 
   hl_override = highlights.override,
   hl_add = highlights.add,
+  tabufline = {
+   lazyload = false
+ }
 }
 
-M.plugins = require "plugins"
-
--- check core.mappings for table structure
--- M.mappings = require "mappings"
+M.nvdash = { load_on_startup = true }
 
 return M

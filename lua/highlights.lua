@@ -9,6 +9,9 @@ M.override = {
   Comment = {
     italic = true,
   },
+  ["@comment"] = {
+    italic = true
+  },
 }
 
 ---@type HLTable

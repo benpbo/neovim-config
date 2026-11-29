@@ -5,15 +5,12 @@ local plugins = {
   {
     "stevearc/conform.nvim",
     event = "BufWritePre",
-    opts = function()
-      return require "configs.conform"
-    end,
+    opts = require "configs.conform",
   },
 
   {
     "neovim/nvim-lspconfig",
     config = function()
-      require "nvchad.configs.lspconfig"
       require "configs.lspconfig"
     end,
   },
@@ -44,7 +41,7 @@ local plugins = {
       return require "configs.rust-tools"
     end,
     config = function(_, opts)
-      require("rust-tools").setup(opts)
+      require("config.rust-tools").setup(opts)
     end,
   },
 
